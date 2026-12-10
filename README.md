@@ -12,6 +12,10 @@ two editors**, encrypted, and never through our servers. EchoChat is part of
 the [EchoTools](https://echotools.dev) suite by PiGON AI. **Free, no account,
 no telemetry.**
 
+![A chat in the EchoChat drawer: messages, effects, a reaction and a file sent between two editors](images/chat.png)
+![Sending with a reaction: hearts, effects and Milo's Christmas sprites](images/christmas-reactions.png)
+![The emoji picker, for reacting to a message](images/emoji-picker.png)
+
 ## Why EchoChat
 
 - **Your friends, beside your code.** Open the EchoChat drawer and your
