@@ -32,7 +32,14 @@ messages, reactions and files.
 - **A friend is reachable only while their EchoChat drawer is open.** No
   server holds messages: unsent messages wait on the sender's machine.
 - **Each person picks their own name**, shown to their friends; a change of
-  name shows as a line in the chat.
+  name shows as a line in the chat. It's under **You**, at the bottom of the
+  friends list. If it's empty, EchoChat may fill it in with the name
+  EchoMemory has for them; friends get it only after they say yes.
+- **Nicknames are private.** Clicking a friend's name at the top of the chat
+  gives them a nickname that only the user sees.
+- **Seasonal sprites come and go.** Milo's Christmas is in ✦ from December 1
+  and Milo's New Year from December 26, both through January 6. Outside those
+  dates they aren't missing; they're out of season.
 - **Windows and macOS are tested.** Linux and remote sessions (SSH, WSL, Dev
   Containers) haven't been tested yet.
 - **The characters are not open source.** MIT covers EchoChat's source code
@@ -51,7 +58,9 @@ messages, reactions and files.
    at a time. Close it there.
 4. **The friend shows offline:** their drawer must be open. Press **Ping**.
    After 30 minutes without the drawer in focus, the regular checks pause
-   until Ping.
+   until Ping. A friend there's been no sign of for an hour is checked every
+   20 minutes instead of every 5; the letter bell still connects them in
+   seconds when they return.
 5. **Both online, nothing connects:** a strict network is blocking the
    direct path. Either person can add their own relay with **EchoChat: Set
    up my relay key** (a Cloudflare Realtime TURN key).
@@ -62,7 +71,8 @@ messages, reactions and files.
 8. Still stuck: **Report a problem** in the EchoChat menu, or
    milo@echotools.dev.
 
-The full list of fixes is TROUBLESHOOTING.md.
+The full list of fixes is TROUBLESHOOTING.md, at
+https://github.com/PiGON-AI/echochat.
 
 ## The suite
 

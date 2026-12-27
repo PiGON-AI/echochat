@@ -4,13 +4,20 @@ EchoChat ships no music. What it does ship, and who made it:
 
 ## Milo's Christmas
 
-The Christmas sprites that join the effects all December and on New Year's
-Day (`echochat/art/christmas/`): bells, candy canes, cocoa, elves,
+The Christmas sprites that join the effects from December 1 through
+January 6 (`echochat/art/christmas/`): bells, candy canes, cocoa, elves,
 gingerbread, holly, mistletoe, mittens, nutcrackers, ornaments, pine cones,
 presents, sleighs, snowflakes, snow globes, snowmen and the rest. Made by
 PiGON AI. **Milo ©** is a character owned by PiGON EVOLUTIVE AI LLC, so
 these pictures are © 2026 PiGON EVOLUTIVE AI LLC, all rights reserved (see
 LICENSE).
+
+## Milo's New Year
+
+The New Year sprites that join the effects from December 26 through
+January 6 (`echochat/art/newyear/`): fireworks, confetti and streamers, party
+hats and blowers, popping champagne, champagne glasses and 2027. Made by
+PiGON AI. Owned by PiGON EVOLUTIVE AI LLC.
 
 ## Effects and skins
 

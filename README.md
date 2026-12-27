@@ -13,7 +13,7 @@ the [EchoTools](https://echotools.dev) suite by PiGON AI. **Free, no account,
 no telemetry.**
 
 ![A chat in the EchoChat drawer: messages, effects, a reaction and a file sent between two editors](images/chat.png)
-![Sending with a reaction: hearts, effects and Milo's Christmas sprites](images/christmas-reactions.png)
+![Sending with a reaction: hearts, effects and Milo's holiday sprites](images/christmas-reactions.png)
 ![The emoji picker, for reacting to a message](images/emoji-picker.png)
 
 ## Why EchoChat
@@ -26,7 +26,7 @@ no telemetry.**
 - **Only the friends you choose.** Nobody can find you or message you. A
   friend is someone you paired with, face to face over a check word.
 - **It's yours to play with.** Emoji reactions, full-window effects with
-  sound, Milo's Christmas sprites, and chat skins that dress up to match your
+  sound, Milo's Christmas and New Year sprites, and chat skins that dress up to match your
   colour theme.
 
 ## How pairing works
@@ -42,8 +42,8 @@ no telemetry.**
 5. **You're friends.** Each of you arrives on the other's list with the name
    you chose. Everybody is in charge of their own name: change yours any time
    in ⚙, and your friends see the new one, with a line in the chat saying you
-   changed it, so nobody can switch names quietly. From now on, whenever both of you have EchoChat open,
-   the two editors find each other on their own.
+   changed it, so nobody can switch names quietly. From now on, whenever both
+   of you have EchoChat open, the two editors find each other on their own.
 
 ## Getting started
 
@@ -64,6 +64,12 @@ no telemetry.**
   wait on your machine and go the moment you're both online. Want to reach
   them now? Press **Ping**: it says **Connecting…** while EchoChat tries, and
   **Online** when they answer.
+- **Nicknames.** Click a friend's name at the top of the chat to give them a
+  nickname. Only you see it: they never do, and Milo still says the name they
+  chose.
+- **Your name.** It's under **You**, at the bottom of your friends. If you
+  haven't chosen one yet and you use EchoMemory, the name Milo calls you is
+  filled in for you to keep or change.
 - **Typing and read receipts.** You see when a friend is typing. **Seen** is
   off by default and works both ways: with it on, friends who also turned it
   on see when you've read their messages, and you see theirs. **Delivered**
@@ -86,9 +92,17 @@ no telemetry.**
 - **Send with a reaction.** Press **✦** and your message arrives with a
   full-window effect and its own short sound: Love, Thumbs up, Thumbs down,
   Haha, Wow, Question, Balloons, Fireworks, Heartbeat, Celebrate, Sparkle,
-  Confetti and Happy New Year. Effect sounds can be turned off in ⚙.
-- **Milo's Christmas.** All December and on New Year's Day, Milo's Christmas
+  Confetti, and Happy New Year from December 26. Effect sounds can be turned
+  off in ⚙.
+- **Milo's Christmas.** From December 1 through January 6, Milo's Christmas
   sprites join the effects.
+- **Milo's New Year.** From December 26 through January 6: fireworks,
+  confetti and streamers, party hats and blowers, popping champagne,
+  champagne glasses and 2027. A friend whose EchoChat is older sees Happy New
+  Year instead.
+- **Happy New Year.** On January 1, the first time EchoChat is open, it
+  greets you with a small celebration, once. It's made on your own computer:
+  nobody sent it, and nothing is sent.
 - **Chat skins.** EchoChat dresses to match your colour theme. With one of
   EchoThemes' Milo themes on (Santa, Elf, Blitzen, Lantern, Prism, Zest or
   Vesper), the bubbles take the theme's shape, glow, little ornaments and its
@@ -123,15 +137,16 @@ its own: it isn't shared with EchoLive.
   **Keep my chats**: 2 weeks, 1 year (the default) or Forever. Your friend
   chooses for their own computer.
 - **Erase is one command.** **EchoChat: Erase everything on this machine**
-  removes your chats, the files EchoChat is holding, your friends and Echo
-  Chat's keys from this computer, and closes your mailboxes on the
-  introductions server. Files you already saved somewhere stay yours.
+  removes your chats, the files EchoChat is holding, your friends and
+  EchoChat's keys from this computer, and asks the introductions server to
+  close your mailboxes. Offline, it can't: it tells you which ones weren't
+  confirmed, and a room nobody uses is removed after 180 days. Files you already saved somewhere stay yours.
 - **No telemetry, no analytics, no account.**
 
 ## What it costs, measured
 
-- **Package:** about 7 MB to download, 8 MB on disk. Most of that is the fun:
-  Milo's Christmas sprites and the effects' art (about 6 MB), the sounds and
+- **Package:** about 9 MB to download, 10 MB on disk. Most of that is the fun:
+  Milo's holiday sprites and the effects' art (about 8 MB), the sounds and
   the emoji palette. The code itself is about 0.4 MB.
 - **CPU and battery:** not measured yet, so we won't guess.
 
@@ -147,7 +162,7 @@ its own: it isn't shared with EchoLive.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Your name | asked the first time you pair | How your friends see you; change it any time |
+| Your name | asked the first time you pair, filled in from EchoMemory if you use it | How your friends see you; change it any time |
 | Seen | Off | Read receipts, both ways, only between friends who both turned it on |
 | Pictures from friends | Off | Shows pictures your friends send |
 | Effect sounds | On | The short sound that plays with a full-window effect |

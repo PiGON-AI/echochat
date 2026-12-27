@@ -26,10 +26,14 @@ What EchoChat promises, so you know what to test:
   checked against its SHA-256 when it arrives. EchoChat never opens or runs
   a file.
 - **Erase is one command.** **EchoChat: Erase everything on this machine**
-  removes everything EchoChat holds on the computer, every key it stored,
-  and your mailboxes on the introductions server. If it can't finish
-  (another window, or no network), it says so and finishes the next time
-  EchoChat starts.
+  removes what EchoChat holds on the computer and every key it stored, and
+  asks the introductions server, once, to close your mailboxes. That part
+  needs a connection: EchoChat names any friend whose mailbox wasn't
+  confirmed closed, and can't ask again, because the keys are gone (an
+  unused mailbox is removed after 180 days). If something on the computer
+  couldn't be erased yet, it says so and finishes the next time EchoChat
+  starts. If EchoChat is open in another window, nothing is erased: run it
+  there. DISCLOSURES lists the two small flags that stay.
 
 The complete list of what EchoChat sends, receives and stores is
 [DISCLOSURES.md](DISCLOSURES.md). If that page and the extension ever

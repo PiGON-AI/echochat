@@ -55,8 +55,9 @@ regardless of this file.
   pair's mailbox has a room id, a token (the server keeps only its SHA-256)
   and a seal key (AES-256-GCM for every letter, never sent), all derived with
   HKDF-SHA256 from the pair secret. Checks are bounded: at most 3 friends at
-  once and 6 checks a minute in all; regular checks pause after 30 minutes
-  without the drawer in focus. Letters are deleted after an hour; a room
+  once and 6 checks a minute in all; a friend with no sign for an hour is
+  checked every 20 minutes instead of every 5 while the letter bell listens
+  for them; regular checks pause after 30 minutes without the drawer in focus. Letters are deleted after an hour; a room
   unused for 180 days is removed.
 - Letter bell: one Supabase Realtime WebSocket while a friend isn't
   connected. After a letter is posted, the server sends an empty "ring" on a
@@ -74,15 +75,23 @@ regardless of this file.
   Delivered receipts, Seen receipts only between friends who both turned
   them on, files up to 50 MB (offer first, sent only after Accept, SHA-256
   checked, never opened or run), full-window effects with synthesized
-  sounds, December Christmas sprites, chat skins that follow EchoThemes'
-  Milo themes, and each person's own chosen name.
+  sounds, Christmas and New Year sprites in season, chat skins that follow EchoThemes'
+  Milo themes, each person's own chosen name (sent in the sealed pairing
+  confirm, then over the direct chat when it changes), and private nicknames
+  that never leave the user's machine. Newer effects travel in `effect2`
+  beside a fallback in `effect` that 0.1.0 knows.
 - Storage: chats, file list and settings in the extension's storage folder,
   kept 2 weeks, 1 year (default) or forever; keys only in SecretStorage.
-  "EchoChat: Erase everything on this machine" removes all of it and closes
-  the user's rooms on the server.
+  "EchoChat: Erase everything on this machine" removes all of it and asks
+  the server, once, to close the user's rooms. Offline, those closures are
+  reported as not confirmed and aren't retried (the keys are gone).
 - With EchoAvatar: when a friend comes online, EchoChat may hand Milo the
-  friend's chosen name (one plain line) so he can say it. Nothing else
-  crosses.
+  friend's own chosen name (one plain line, never the user's nickname for
+  them) so he can say it, through the voice picked in EchoVoice, which may be
+  an online one. Nothing else crosses.
+- With EchoMemory: only while the user has no name yet, EchoChat asks it once
+  for the name Milo calls the user and uses it as a suggestion. Nothing is
+  sent to friends until the user confirms it.
 - Privacy: no telemetry, no analytics, no account. The drawer's CSP allows
   only the extension's own files. DISCLOSURES.md holds the complete
   itemized network and storage table — treat it as the authority over any
